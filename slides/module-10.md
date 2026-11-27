@@ -145,6 +145,17 @@ passwords in plaintext.
 
 ---
 
+# NAT Terminology
+
+| | Static NAT | PAT (Overload) |
+|---|---|---|
+| Mapping | 1-to-1: One specific private IP maps permanently to one specific public IP | Many-to-1: Multiple private IPs share a single public IP simultaneously using unique port numbers |
+| Traffic Direction | Inbound & Outbound (primarily used so outside users can reach an internal device) | Outbound-initiated (internal users reach the internet; replies are tracked back via port numbers) |
+| Translation Table | Permanent: Always stays in the NAT table even without active traffic | Dynamic: Created only during active sessions and expires shortly after traffic stops |
+| Use case | Hosting public-facing servers (Web, Mail, FTP) inside a private network | Connecting an entire home, office, or campus LAN to the internet using just one ISP public IP |
+
+---
+
 # NAT/PAT in Action
 
 The router rewrites the source IP and port as a packet leaves the inside
