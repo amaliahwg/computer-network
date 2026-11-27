@@ -131,10 +131,10 @@ passwords in plaintext.
 
 # NAT Terminology
 
-| Term | Meaning | Example |
-|------|---------|---------|
-| Inside local | Private IP of an inside host | 192.168.1.10 |
-| Inside global | Public IP representing that host outside | 203.0.113.5 |
+| Term | Meaning | Perspective | Example |
+|------|---------|---------|---------|
+| Inside local | The actual private IP assigned to a device inside your local network | Seen from inside your LAN | 192.168.1.10 |
+| Inside global | The public IP that represents your internal device to the outside world after NAT translates it | Seen from outside (the internet) | 203.0.113.5 |
 
 | | Static NAT | PAT (Overload) |
 |---|---|---|
