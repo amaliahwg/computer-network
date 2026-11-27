@@ -138,11 +138,6 @@ passwords in plaintext.
 | Outside global | The actual public IP assigned to a destination server or host on the external network | Seen from outside (the internet) | 8.8.8.8 or 192.168.2.10 (the target server's real external IP) |
 | Outside local | The IP address of an external host as it appears to your internal network (usually identical to Outside Global, unless you use Destination NAT to mask the external server's IP) | Seen from inside your LAN | 8.8.8.8 (usually same as Outside Global) |
 
-| | Static NAT | PAT (Overload) |
-|---|---|---|
-| Mapping | 1-to-1: One specific private IP maps permanently to one specific public IP | Many-to-1: Multiple private IPs share a single public IP simultaneously using unique port numbers |
-| Use case | Hosting public-facing servers (Web, Mail, FTP) inside a private network | Connecting an entire home, office, or campus LAN to the internet using just one ISP public IP. |
-
 ---
 
 # NAT Terminology
