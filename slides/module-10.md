@@ -69,7 +69,7 @@ to have its own.
 - WAN links without authentication let anyone who taps the line masquerade as the other site
 
 <div class="why">
-<strong>In industry:</strong> NAT/PAT runs on nearly every home router and enterprise edge device in the world - it is the single most-deployed IPv4 workaround in networking history.
+<strong>In industry:</strong> NAT (Network Address Translation)/PAT (Port Address Translation) runs on nearly every home router and enterprise edge device in the world - it is the single most-deployed IPv4 workaround in networking history.
 </div>
 
 ---
@@ -87,7 +87,7 @@ to have its own.
 
 # By the End of This Module, You Can
 
-1. Configure PPP encapsulation and CHAP authentication on a serial WAN link
+1. Configure PPP (Point-to-Point Protocol) encapsulation and CHAP (Challenge Handshake Authentication Protocol) authentication on a serial WAN link
 2. Configure static NAT (one-to-one) and PAT/NAT overload (many-to-one)
 3. Verify NAT operation with `show ip nat translations`
 4. Explain inside/outside, local/global NAT terminology
@@ -110,7 +110,7 @@ mechanism keeping IPv4 alive.
 
 # CHAP Authentication: Definition
 
-> **CHAP** authenticates a WAN link without ever sending the password
+> **CHAP (Challenge Handshake Authentication Protocol)** authenticates a WAN link without ever sending the password
 > across it: the authenticator sends a random challenge, the responder
 > replies with an MD5 hash of (challenge + password), and the
 > authenticator verifies the hash locally.
@@ -118,7 +118,12 @@ mechanism keeping IPv4 alive.
 Same principle as `enable secret` (Module 3): never send or store
 passwords in plaintext.
 
-![h:180](./images/module10-chap-handshake.svg)
+---
+<!-- SLOT 9: Core concept -->
+
+# CHAP Authentication: Definition
+
+![h:340](./images/module10-chap-handshake.svg)
 
 ---
 
